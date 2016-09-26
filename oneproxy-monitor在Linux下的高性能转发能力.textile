@@ -1,14 +1,14 @@
 目前oneproxy-monitor支持两种多复用io操作方法，分别是select 和 epoll。在Linux下面针对epoll方式进行了压测，在我们的环境上面能够压测到34Wtps左右。下面来介绍下具体压测的情况：<br/>
-## 1. 部署情况
+## 部署情况
 pgbench所在主机：172.30.12.8<br/>
 oneproxy-monitor所在主机：172.30.12.10<br/>
 数据库所在主机：172.30.12.12, 172.30.12.9, 172.30.12.7, 172.30.12.6<br/>
 通过oneproxy-monitor启动四个端口分别为9999,8888,7777,6666。pgbench通过连接oneproxy-monitor的9999端口查询172.30.12.12上面的数据，通过8888查询172.30.12.9上面的数据，依次类推。<br/>
-## 2. oneproxy-monitor所在主机配置情况
+## oneproxy-monitor所在主机配置情况
 操作系统版本：Linux localhost.localdomain 2.6.32-573.7.1.el6.x86_64 #1 SMP Tue Sep 22 22:00:00 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux<br/>
 cpu：Intel(R) Xeon(R) CPU E5620  @ 2.40GHz, 16个cpu<br/>
 网络：1000Mb/s<br/>
-## 3. 测试情况
+## 测试情况
 查询172.30.12.12数据库的tps情况：<br/>
 progress: 275.0 s, 98815.2 tps, lat 2.528 ms stddev 1.651<br/>
 progress: 280.0 s, 99434.2 tps, lat 2.512 ms stddev 1.629<br/>
