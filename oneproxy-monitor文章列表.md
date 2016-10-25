@@ -4,3 +4,4 @@
 2016-09-27 [oneproxy-monitor的配置](https://my.oschina.net/u/918218/blog/752230)<br/>
 2016-09-27 [oneproxy-for-sqlserver的配置](https://my.oschina.net/u/918218/blog/752241)<br/>
 2016-10-19 [oneproxy-monitor 支持协议层的数据调试功能](https://my.oschina.net/u/918218/blog/760605)<br/>
+2016-10-25 [sql server中间件支持前后端密码分离](https://my.oschina.net/u/918218/blog/775309)<br/>
