@@ -7,3 +7,4 @@
 2016-10-25 [sql server中间件支持前后端密码分离](https://my.oschina.net/u/918218/blog/775309)<br/>
 2016-11-08 [sql server中间件支持读写分离功能](https://my.oschina.net/u/918218/blog/783761)<br/>
 2016-11-16 [sql server中间件支持连接池功能](https://my.oschina.net/u/918218/blog/787466)<br/>
+2016-11-23 [oneproxy-monitor支持在线更新配置](https://my.oschina.net/u/918218/blog/793174)<br/>
